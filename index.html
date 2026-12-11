@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101116">
+    <meta name="description" content="Demonstrações interativas de projetos de programação, web, lógica e dados.">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <title>Projetos Complementares — Laboratório de ideias</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#catalogo">Pular para o catálogo</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Projetos Complementares, início">
+        <span class="brand-mark" aria-hidden="true">PC</span>
+        <span>PROJETOS <strong>COMPLEMENTARES</strong></span>
+      </a>
+      <a class="header-link" href="https://github.com/richielmartillo" target="_blank" rel="noopener noreferrer">Repositórios de origem <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> COLEÇÃO INTERATIVA · 22 DEMONSTRAÇÕES</p>
+          <h1 id="page-title">Projetos que<br><span>conectam ideias.</span></h1>
+          <p class="intro">Uma coleção de exercícios transformados em pequenas ferramentas: da lógica de programação a aplicações web, APIs e dados. Explore, experimente e consulte o código original.</p>
+          <a class="hero-cta" href="#catalogo">Explorar projetos <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="network-panel">
+          <div class="network-heading"><span>MAPA DE TECNOLOGIAS</span><span class="network-live"><i></i> AO VIVO</span></div>
+          <svg class="network" viewBox="0 0 620 340" role="img" aria-labelledby="network-title network-desc">
+            <title id="network-title">Tecnologias conectadas às demonstrações</title>
+            <desc id="network-desc">Linhas animadas ligam linguagens e ferramentas encontradas nos repositórios aos projetos do portal.</desc>
+            <g class="network-lines" fill="none">
+              <path d="M75 64 C200 64 198 138 310 170 S470 276 548 276"/>
+              <path d="M75 156 C180 156 206 130 310 170 S450 64 548 64"/>
+              <path d="M75 248 C202 248 200 195 310 170 S430 156 548 156"/>
+              <path d="M75 64 C170 108 200 230 310 170 S438 248 548 248"/>
+              <path d="M75 248 C190 206 202 102 310 170 S431 64 548 64"/>
+            </g>
+            <g class="network-pulses" aria-hidden="true">
+              <circle r="3"><animateMotion dur="7s" repeatCount="indefinite" path="M75 64 C200 64 198 138 310 170 S470 276 548 276"/></circle>
+              <circle r="3"><animateMotion dur="9s" repeatCount="indefinite" path="M75 156 C180 156 206 130 310 170 S450 64 548 64"/></circle>
+              <circle r="3"><animateMotion dur="8s" repeatCount="indefinite" path="M75 248 C202 248 200 195 310 170 S430 156 548 156"/></circle>
+              <circle r="3"><animateMotion dur="10s" repeatCount="indefinite" path="M75 64 C170 108 200 230 310 170 S438 248 548 248"/></circle>
+            </g>
+            <g class="network-nodes">
+              <g transform="translate(22 46)"><rect width="108" height="36" rx="18"/><text x="54" y="23">JavaScript</text></g>
+              <g transform="translate(22 138)"><rect width="108" height="36" rx="18"/><text x="54" y="23">HTML · CSS</text></g>
+              <g transform="translate(22 230)"><rect width="108" height="36" rx="18"/><text x="54" y="23">Node · SQL</text></g>
+              <g transform="translate(258 152)" class="node-core"><circle r="30"/><text y="4">LAB</text></g>
+              <g transform="translate(490 46)"><rect width="108" height="36" rx="18"/><text x="54" y="23">React</text></g>
+              <g transform="translate(490 138)"><rect width="108" height="36" rx="18"/><text x="54" y="23">Python</text></g>
+              <g transform="translate(490 230)"><rect width="108" height="36" rx="18"/><text x="54" y="23">C# · COBOL</text></g>
+            </g>
+          </svg>
+          <p class="network-caption">Linguagens e tecnologias verificadas nos códigos de origem</p>
+        </div>
+        <div class="hero-orb orb-one" aria-hidden="true"></div>
+        <div class="hero-orb orb-two" aria-hidden="true"></div>
+      </section>
+
+      <section class="technology-strip" aria-labelledby="tech-title">
+        <div>
+          <p class="eyebrow">FEITO COM O QUE JÁ EXISTE</p>
+          <h2 id="tech-title">Tecnologias da coleção</h2>
+        </div>
+        <ul class="tech-list" aria-label="Tecnologias encontradas nos projetos incluídos">
+          <li>JavaScript</li><li>HTML</li><li>CSS</li><li>Node.js</li><li>Express</li><li>SQLite</li><li>MongoDB</li><li>React</li><li>Python</li><li>Flask</li><li>PHP</li><li>MySQL</li><li>SQL</li><li>C#</li><li>ASP.NET Core</li><li>COBOL</li><li>Docker</li>
+        </ul>
+      </section>
+
+      <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow">APRENDA FAZENDO</p>
+            <h2 id="catalog-title">Explore o catálogo</h2>
+            <p class="catalog-subtitle">Busque por projeto, tecnologia ou o que você quer fazer.</p>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+
+        <form class="search-bar" role="search" id="search-form">
+          <label class="sr-only" for="project-search">Buscar por nome, tecnologia ou funcionalidade</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="project-search" type="search" placeholder="Ex.: tarefas, Python, validar e-mail…" autocomplete="off">
+          <button type="submit">Buscar</button>
+        </form>
+
+        <div class="filters">
+          <div class="filter-group" aria-label="Filtrar por categoria" id="category-filters"></div>
+          <label class="technology-filter">Tecnologia
+            <select id="technology-filter" aria-label="Filtrar por tecnologia">
+              <option value="">Todas</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>Nenhum projeto corresponde a essa busca. Tente outro termo ou limpe os filtros.</p>
+      </section>
+
+      <section class="note-panel" aria-label="Sobre os modos de demonstração">
+        <span class="note-icon" aria-hidden="true">i</span>
+        <p><strong>Sobre as demonstrações:</strong> aplicações que originalmente usam servidor, banco de dados ou outra linguagem estão identificadas como <em>Modo demonstração</em>. Nenhuma simulação é apresentada como execução real do backend, banco ou linguagem de origem.</p>
+        <a href="./docs/inventario.md">Ver inventário e limitações <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">PC</span><span>PROJETOS <strong>COMPLEMENTARES</strong></span></a>
+      <p>Feito para explorar, aprender e criar.</p>
+      <a href="https://github.com/richielmartillo/projeto-complementar" target="_blank" rel="noopener noreferrer">Código do portal ↗</a>
+    </footer>
+  </body>
+</html>
